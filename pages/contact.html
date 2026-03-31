@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Schmitz Cleaning Balls</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container d-flex align-items-center">
+      <a class="navbar-brand" href="../index.html"><img src="/images/logo.png" alt="Schmitz"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"><span></span><span></span><span></span></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="products.html" data-bs-toggle="dropdown">Products</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="products.html">All Products</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item" href="product-details.html">RS / RSL / RSR</a></li><li><a class="dropdown-item" href="product-details.html">RB / RBL</a></li><li><a class="dropdown-item" href="product-details.html">RA / RAT</a></li></ul></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="btn btn-primary btn-sm ms-lg-3" href="contact.html"><i class="fas fa-envelope me-1"></i> Get a Quote</a></li>
+        </ul>
+        <div class="lang-switch"><span>EN</span> <i class="fas fa-chevron-down" style="font-size:8px"></i></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p class="subtitle">We'd love to hear from you</p>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../index.html">Home</a></li><li class="breadcrumb-item active">Contact</li></ol></nav>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="section-sm" style="margin-top:-30px;position:relative;z-index:2">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 reveal delay-1">
+          <div class="feature-card h-100">
+            <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+            <h5>Visit Us</h5>
+            <p class="mb-0">Bahnhofsstraße 45a<br>31188 Holle, Germany</p>
+          </div>
+        </div>
+        <div class="col-lg-4 reveal delay-2">
+          <div class="feature-card h-100">
+            <div class="icon-box" style="background:rgba(37,99,235,.08);color:#2563eb"><i class="fas fa-phone-alt"></i></div>
+            <h5>Call Us</h5>
+            <p class="mb-1">Phone: +49 (0) 5062-2626</p>
+            <p class="mb-0 small text-muted">Fax: +49 (0) 5062-300</p>
+          </div>
+        </div>
+        <div class="col-lg-4 reveal delay-3">
+          <div class="feature-card h-100">
+            <div class="icon-box" style="background:rgba(13,148,136,.08);color:#0d9488"><i class="fas fa-envelope"></i></div>
+            <h5>Email Us</h5>
+            <p class="mb-0"><a href="mailto:info@schmitz-cleaningballs.de">info@schmitz-cleaningballs.de</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM & DETAILS -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Contact Form -->
+        <div class="col-lg-7 reveal-left">
+          <div class="section-badge"><i class="fas fa-paper-plane"></i> Send a Message</div>
+          <h2 class="mb-2">Get in Touch</h2>
+          <p class="text-muted mb-4">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+          <!-- Success Alert -->
+          <div class="alert alert-success d-none" id="formSuccess" role="alert">
+            <i class="fas fa-check-circle me-2"></i><strong>Thank you!</strong> Your message has been sent successfully. We'll respond within 24 hours.
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="fg">
+                  <label class="form-label">Full Name <span style="color:var(--primary)">*</span></label>
+                  <input type="text" class="form-control" name="name" placeholder="Your full name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="fg">
+                  <label class="form-label">Email Address <span style="color:var(--primary)">*</span></label>
+                  <input type="email" class="form-control" name="email" placeholder="your@email.com" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="fg">
+                  <label class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" name="phone" placeholder="+49 123 456 7890">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="fg">
+                  <label class="form-label">Subject <span style="color:var(--primary)">*</span></label>
+                  <select class="form-select" name="subject" required>
+                    <option value="" selected disabled>Select a subject</option>
+                    <option>Product Inquiry</option>
+                    <option>Technical Support</option>
+                    <option>Custom Order Request</option>
+                    <option>Partnership Inquiry</option>
+                    <option>General Question</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a subject.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="fg">
+                  <label class="form-label">Your Message <span style="color:var(--primary)">*</span></label>
+                  <textarea class="form-control" name="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+                  <div class="invalid-feedback">Please enter your message.</div>
+                </div>
+              </div>
+
+              <!-- Honeypot (anti-spam, hidden from users) -->
+              <div style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden" aria-hidden="true">
+                <label>Leave this empty</label>
+                <input type="text" name="website_url" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="col-12">
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" id="privacyCheck" required>
+                  <label class="form-check-label small text-muted" for="privacyCheck">
+                    I agree to the storage and processing of my personal data. <span style="color:var(--primary)">*</span>
+                  </label>
+                  <div class="invalid-feedback">You must agree to the privacy policy.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  <i class="fas fa-paper-plane me-2"></i>Send Message
+                </button>
+              </div>
+            </div>
+            <p class="small text-muted mt-3"><span style="color:var(--primary)">*</span> Required fields</p>
+          </form>
+        </div>
+
+        <!-- Sidebar Info -->
+        <div class="col-lg-5 reveal-right">
+          <div class="p-4 bg-light rounded-3 border mb-4">
+            <h5 class="mb-3"><i class="fas fa-building text-primary me-2"></i>Schmitz Reinigungskugeln GmbH</h5>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <i class="fas fa-user-tie text-primary mt-1" style="width:18px;text-align:center"></i>
+              <div>
+                <strong style="font-size:.9rem;color:var(--navy)">Anke Leder</strong><br>
+                <span class="small text-muted">Department Manager</span>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <i class="fas fa-map-marker-alt text-primary mt-1" style="width:18px;text-align:center"></i>
+              <span style="font-size:.9rem">Bahnhofsstraße 45a<br>31188 Holle, Germany</span>
+            </div>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <i class="fas fa-phone text-primary mt-1" style="width:18px;text-align:center"></i>
+              <div style="font-size:.9rem">
+                +49 (0) 5062-2626<br>
+                +49 (0) 5062-963544
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <i class="fas fa-fax text-primary mt-1" style="width:18px;text-align:center"></i>
+              <span style="font-size:.9rem">+49 (0) 5062-300</span>
+            </div>
+            <div class="d-flex align-items-start gap-3">
+              <i class="fas fa-envelope text-primary mt-1" style="width:18px;text-align:center"></i>
+              <a href="mailto:info@schmitz-cleaningballs.de" style="font-size:.9rem">info@schmitz-cleaningballs.de</a>
+            </div>
+          </div>
+
+          <!-- Partner Info 
+          <div class="p-4 bg-light rounded-3 border mb-4">
+            <h5 class="mb-3"><i class="fas fa-handshake text-primary me-2"></i>Partner</h5>
+            <div class="d-flex align-items-center gap-3">
+              <img src="https://schmitz-cleaningballs.de/wp-content/uploads/2024/06/logo_BGR.gif" alt="BGR Energy Systems" style="height:32px;opacity:.7">
+              <div>
+                <strong style="font-size:.85rem;color:var(--navy)">BGR Energy Systems Limited</strong><br>
+                <a href="http://bgrcorp.com/" target="_blank" class="small text-muted">bgrcorp.com</a>
+              </div>
+            </div>
+          </div>-->
+
+          <!-- Business Hours -->
+          <div class="p-4 bg-light rounded-3 border">
+            <h5 class="mb-3"><i class="fas fa-clock text-primary me-2"></i>Business Hours</h5>
+            <div class="d-flex justify-content-between py-2 border-bottom" style="font-size:.9rem">
+              <span>Monday – Friday</span>
+              <strong style="color:var(--navy)">8:00 – 17:00</strong>
+            </div>
+            <div class="d-flex justify-content-between py-2 border-bottom" style="font-size:.9rem">
+              <span>Saturday</span>
+              <strong style="color:var(--navy)">By appointment</strong>
+            </div>
+            <div class="d-flex justify-content-between py-2" style="font-size:.9rem">
+              <span>Sunday</span>
+              <span class="text-muted">Closed</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="section-sm section-gray">
+    <div class="container">
+      <div class="section-header text-center">
+        <h3 class="reveal">Find Us on the Map</h3>
+      </div>
+      <div class="map-wrapper reveal">
+        <div class="text-center p-4">
+          <i class="fas fa-map-marked-alt fa-3x text-muted mb-3 d-block" style="opacity:.3"></i>
+          <p class="text-muted mb-2">Google Maps – Bahnhofsstraße 45a, 31188 Holle, Germany</p>
+          <a href="https://maps.google.com/?q=Bahnhofsstraße+45a+31188+Holle+Germany" target="_blank" class="btn btn-sm btn-outline-primary">
+            <i class="fas fa-external-link-alt me-1"></i>Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4"><div class="footer-logo"><img src="https://schmitz-cleaningballs.de/wp-content/uploads/2024/06/schmitz_logo_quer_en_white.svg" alt="Schmitz"></div><p>Innovative cleaning ball solutions since 1990.</p><div class="social-icons mt-3"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+        <div class="col-lg-2 col-md-4"><h5>Quick Links</h5><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-lg-2 col-md-4"><h5>Products</h5><ul class="footer-links"><li><a href="product-details.html">RS / RSL / RSR</a></li><li><a href="product-details.html">RB / RBL</a></li><li><a href="product-details.html">RA / RAT</a></li><li><a href="product-details.html">RT / RTL</a></li></ul></div>
+        <div class="col-lg-4 col-md-4"><h5>Contact Info</h5><div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Bahnhofsstraße 45a, 31188 Holle, Germany</span></div><div class="contact-item"><i class="fas fa-phone"></i><span>+49 (0) 5062-2626</span></div><div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:info@schmitz-cleaningballs.de">info@schmitz-cleaningballs.de</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>Copyright &copy; 2024 Schmitz Cleaning Balls GmbH. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
